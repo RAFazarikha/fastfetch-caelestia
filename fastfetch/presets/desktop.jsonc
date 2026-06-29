@@ -1,0 +1,59 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+      "type": "file",
+      "source": "~/.config/fastfetch/logos/logo_R_fix.ansi.txt",
+      "padding": {
+          "top": 2,
+          "left": 2,
+          "right": 6
+      }
+  },
+  "display": {
+      "color": {
+          "title": "bright_magenta",
+          "keys": "bright_blue",
+          "output": "bright_white",
+          "separator": "white"
+      },
+      "separator": "  "
+  },
+  "modules": [
+      {
+          "type": "title",
+          "color": {
+              "user": "bright_magenta",
+              "at": "white",
+              "host": "bright_blue"
+          }
+      },
+      {
+          "type": "custom",
+          "format": "─────────────────────────",
+          "outputColor": "white"
+      },
+      { "type": "os", "key": "󰣇  OS", "keyColor": "bright_blue" },
+      { "type": "host", "key": "󰌢  Host", "keyColor": "bright_blue" },
+      { "type": "kernel", "key": "󰒔  Kernel", "keyColor": "bright_blue" },
+      { "type": "uptime", "key": "󰥔  Uptime", "keyColor": "bright_blue" },
+      { "type": "packages", "key": "󰏖  Packages", "keyColor": "bright_blue" },
+      { "type": "wm", "key": "  WM", "keyColor": "bright_blue" },
+      { "type": "shell", "key": "  Shell", "keyColor": "bright_blue" },
+      { "type": "terminal", "key": "  Terminal", "keyColor": "bright_blue" },
+      { "type": "break" },
+      { "type": "cpu", "key": "󰻠  CPU", "keyColor": "bright_magenta", "format": "{1}" },
+      { "type": "gpu", "key": "󰍛  GPU", "keyColor": "bright_magenta", "format": "{2}" },
+      { "type": "break" },
+      { "type": "memory", "key": "  RAM", "keyColor": "bright_blue", "format": "{1} / {2}" },
+      { "type": "disk", "key": "  Disk (/)", "folders": "/", "keyColor": "bright_blue", "format": "{1} / {2} ({3})" },
+      { "type": "disk", "key": "  Disk (/home)", "folders": "/home", "keyColor": "bright_blue", "format": "{1} / {2} ({3})" },
+      { "type": "battery", "key": "󰂄  Battery", "keyColor": "bright_blue" },
+      { "type": "break" },
+      { "type": "localip", "key": "󰩠  Local IP", "keyColor": "bright_magenta" },
+      { "type": "publicip", "key": "󰩠  Public IP", "keyColor": "bright_magenta" },
+      { "type": "break" },
+      { "type": "datetime", "key": "󰥔  Date", "keyColor": "bright_blue", "format": "{1}-{3}-{11} {14}:{17}" },
+      { "type": "break" },
+      { "type": "colors", "symbol": "circle" }
+  ]
+}
